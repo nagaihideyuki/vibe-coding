@@ -1,0 +1,8 @@
+[submodule "LocalMusicPlayer"]
+	path = LocalMusicPlayer
+	url = https://github.com/nagaihideyuki/LocalMusicPlayer.git
+	branch = main
+[submodule "YouTubetomp3_withlyrics"]
+	path = YouTubetomp3_withlyrics
+	url = https://github.com/nagaihideyuki/YouTubetomp3_withlyrics.git
+	branch = main
